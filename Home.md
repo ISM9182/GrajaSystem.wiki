@@ -3,7 +3,8 @@
 
 
 **Descrição**
-# Este projeto consiste no desenvolvimento de um Sistema Integrado para
+
+Este projeto consiste no desenvolvimento de um Sistema Integrado para
 Gerenciamento e Monitoramento da Produção de Ovos em Granjas de Postura.
 A solução visa digitalizar o controle de produção avícola, substituindo anotações
 manuais por uma plataforma que centraliza registros de produção de ovos, consumo de ração,
