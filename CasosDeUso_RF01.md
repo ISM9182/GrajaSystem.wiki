@@ -1,5 +1,5 @@
 ### RF01
-
+[RF01.png](RF01.png)
 ## Descrição: 
 O sistema deve permitir o cadastro de novos usuários por meio do preenchimento
 de informações pessoais e de acesso;
