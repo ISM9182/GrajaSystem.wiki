@@ -1,5 +1,7 @@
 ### RF01
-[RF01.png](RF01.png)
+<img width="618" height="444" alt="RF01" src="https://github.com/user-attachments/assets/6d62d683-e621-4e43-961d-aa94a0da288d" />
+
+
 ## Descrição: 
 O sistema deve permitir o cadastro de novos usuários por meio do preenchimento
 de informações pessoais e de acesso;
