@@ -7,10 +7,10 @@ O sistema deve permitir que o administrador registre o nome da granja vinculada 
 sua conta. Cada usuário administrador poderá possuir apenas uma granja cadastrada.
 
 #### Atores:
-* ● Administrador (usuário autenticado);
+*  Administrador (usuário autenticado);
 Pré-condições
-* ● O administrador deve estar autenticado no sistema;
-* ● Não deve existir nenhuma granja já cadastrada para a conta do administrador;
+*  O administrador deve estar autenticado no sistema;
+*  Não deve existir nenhuma granja já cadastrada para a conta do administrador;
 
 #### Fluxo principal:
 1. O administrador acessa a funcionalidade “Cadastrar Granja”;
